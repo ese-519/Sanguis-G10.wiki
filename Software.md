@@ -18,7 +18,7 @@ Then the I2S peripheral will starting sampling on D0-D7 data lines with referenc
 The GPIO interrupt will also handle the HREF signal, which indicates the end of line and send the address for the line data to compress task (remove 8 redundant zeros in the 16-bit data) via a queue, and save it to a larger RAM area for LCD buffer.
 
 When all lines of a frame is done, the compress task will release the CPU as it will hang up when the queue is empty, and send a semaphore to CPU0 to start pushing LCD buffer onto LCD screen via SPI and start image filtering task.
-![](https://raw.githubusercontent.com/ese-519/Sanguis-G10/master/img/sw2.png)
+![](https://raw.githubusercontent.com/ese-519/Sanguis-G10/master/img/sw1.png)
 
 ## Wireless functionality
 We did try separate tasks for pushing data onto cloud via MQTT protocol over lwip stack and TLS encryption, and sending data to mobile phone via a custom GATT with BLE when in power saving mode. However, when haven't got enough time to reschedule the entire task sets to make system work without conflicting and write a Android client to display the transferred data properly.
