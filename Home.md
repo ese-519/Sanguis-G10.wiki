@@ -1,0 +1,4 @@
+Patients who take chemotherapy treatment will have a significant decrease on their neutrophil, a certain kind of defense white blood cell, which may make patients exposed to huge risk of infection. To help patients to count the range of neutrophil easily at home, we want to develop a handheld device with low cost. 
+## Advantages
+1. Low power requirement: The current for the entire system is around 200mA compared to 2A for Raspberry PI, and so it can be powered by and run smoothly with any portable power supply designed for mobile phone.
+2. Low cost: The cost issue is critical for consumer level product, and the total budget including the custom designed volume pump is around 70$.
